@@ -240,6 +240,16 @@
     .resource-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 24px; }
     .resource-logo { display: grid; min-height: 88px; place-items: center; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
     .resource-logo img { width: 100%; height: 54px; object-fit: contain; }
+    .destination-showcase { margin-top: 52px; }
+    .destination-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+    .destination-heading h3 { font-size: 23px; }
+    .destination-heading p { max-width: 560px; margin: 0; color: var(--text-soft); font-size: 13px; line-height: 1.8; }
+    .destination-category { margin-top: 26px; }
+    .destination-category h4 { margin-bottom: 12px; color: var(--blue); font-size: 13px; letter-spacing: .08em; }
+    .destination-logo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 10px; }
+    .destination-logo { display: flex; min-width: 0; min-height: 108px; flex-direction: column; align-items: center; justify-content: center; padding: 14px 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .destination-logo img { width: 100%; height: 46px; object-fit: contain; }
+    .destination-logo span { margin-top: 10px; color: #425466; font-size: 11px; line-height: 1.4; text-align: center; }
     .outcomes { margin-top: 52px; }
     .outcomes > h3 { margin-bottom: 22px; font-size: 23px; }
     .outcome-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -350,6 +360,10 @@
       .about-grid { gap: 32px; }
       .bio-text p { font-size: 15px; text-align: left; }
       .profile-card, .recruit-card { padding: 24px; }
+      .destination-heading { display: block; }
+      .destination-heading p { margin-top: 10px; }
+      .destination-logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .destination-logo { min-height: 100px; padding: 12px 6px; }
       .research-tabs { flex-wrap: nowrap; margin-right: -16px; padding-right: 16px; overflow-x: auto; scrollbar-width: none; }
       .research-tabs::-webkit-scrollbar { display: none; }
       .research-tab { flex: 0 0 auto; }
@@ -442,8 +456,8 @@
         <div class="hero-copy">
           <span class="eyebrow">MULTIMEDIA INTELLIGENCE · TIANJIN</span>
           <h1 id="heroTitle">Peiguang Jing<span>井佩光</span></h1>
-          <p class="hero-role">副教授 · 硕士生导师 · 博士团导师</p>
-          <p class="hero-affiliation">天津大学电气自动化与信息工程学院<br>School of Electrical and Information Engineering, Tianjin University</p>
+          <p class="hero-role">博士 · 副教授 · 硕士生导师 · 博士团导师</p>
+          <p class="hero-affiliation">天津大学电气自动化与信息工程学院<br>天津大学国际工程师学院<br>天津大学福州国际校区</p>
           <ul class="hero-tags" aria-label="研究领域">
             <li>多媒体内容理解</li><li>计算机视觉</li><li>医学人工智能</li><li>具身智能</li>
           </ul>
@@ -459,10 +473,10 @@
       </div>
       <div class="hero-stats">
         <div class="container stats-grid">
-          <div class="stat"><strong>100+</strong><span>团队学术论文</span></div>
-          <div class="stat"><strong>50+</strong><span>CCF-A / IEEE·ACM Trans</span></div>
-          <div class="stat"><strong>20+</strong><span>授权发明专利</span></div>
-          <div class="stat"><strong>1000+</strong><span>Google Scholar 引用</span></div>
+          <div class="stat"><strong>100+</strong><span>学术论文</span></div>
+          <div class="stat"><strong>90+</strong><span>SCI 收录论文</span></div>
+          <div class="stat"><strong>40+</strong><span>第一 / 通讯作者一区 TOP</span></div>
+          <div class="stat"><strong>2000+</strong><span>Google Scholar 引用</span></div>
         </div>
       </div>
     </section>
@@ -471,21 +485,21 @@
       <div class="container">
         <div class="section-heading" data-reveal>
           <div><span class="section-kicker">About / 个人简介</span><h2 id="aboutTitle">以智能技术，<br>理解多模态世界。</h2></div>
-          <p>围绕多媒体智能与视觉计算开展基础研究，并推动人工智能在内容生产、工业检测与精准医疗中的实际应用。</p>
+          <p>围绕图像与视频智能感知及语义理解开展研究，并推动人工智能在工业、能源、医疗与传媒等领域落地应用。</p>
         </div>
         <div class="about-grid">
-          <div class="bio-text" data-reveal><p>井佩光，博士，天津大学电气自动化与信息工程学院副教授，硕导及博导师团导师，2018年毕业于天津大学信息与通信工程专业获工学博士学位，同年获天津大学优秀博士论文，并入选“北洋学者-青年骨干教师计划”，教育部学位与研究生教育评估监测专家库专家。</p>
-<p>作为项目负责人及项目骨干参与并完成多项国家自然科学基金、天津市人工智能科技重大专项、天津基础科技计划项目、博士后科学基金面上项目、自主创新基金等科研项目。累计获批国家级、省部级、企业委托课题等课题10余项，<strong>其中与中央电视总台旗下的新媒体栏目组《玉渊天谭》持续开展节目的视频内容累计获得千万级点赞量及亿级播放量</strong>。</p>
-<p>研究内容覆盖短视频多维内容理解与分析、多源图像增强与鲁棒异常检测、医学影像处理与精准疗诊等方向，取得具有国际水平、国内领先的成果。已经累计发表60余篇国际SCI期刊论文及10余篇国内高水平中文期刊论文，谷歌学术引用超1000次, 知网单篇最高下载量超2000次。</p>
-<p>担任中国计算机学会及中国图象图形学会会员，连续多年担任多媒体领域顶级国际会议ACM MM程序委员会成员，ACM MM 2023多模态信息检索Workshop的共同组织者, 担任SCI一区期刊Information Processing &amp; Management客座编辑，担任IEEE TPAMI / TIP / TMM / TCSVT / TNNLS / TCYB / TGRS / TASE / SP等40多种国际知名期刊和会议的审稿人，获得SCI期刊Neurocomputing及Journal of Visual Communication of Image Representation的优秀审稿人称号。</p>
-<p>近五年，以第一或通讯作者发表中科院SCI一区或TOP期刊30余篇，ESI高被引论文2篇，ESI热点论文1篇，IEEE / ACM系列长文论文如IEEE TKDE / TIP / TCYB / TCSVT / TMM / IOT等二十余篇，累计授权20余项发明专利。。</p></div>
+          <div class="bio-text" data-reveal><p>井佩光，博士，天津大学电气自动化与信息工程学院副教授，兼任泉州经贸职业技术学院及广西民族大学客座教授，“桐江学者”计划入选者，国家科技专家库入库专家，担任北京、天津、重庆、广西、浙江等省级科技计划项目评审专家。</p>
+<p>长期从事图像与视频智能感知及语义理解研究，成果已在工业、能源、医疗、传媒等领域落地应用，合作单位涵盖中央广播电视总台、中广核、中国电信、中国大众等。</p>
+<p>主持及参与国家自然科学基金、天津市人工智能科技重大专项、天津市基础科技计划、中国博士后科学基金面上项目等横纵向课题二十余项；累计发表学术论文<strong>百余篇</strong>，其中 SCI 收录 <strong>90 余篇</strong>，以第一或通讯作者发表中科院 SCI 一区 TOP 期刊论文 <strong>40 余篇</strong>，ESI 高被引论文 2 篇、ESI 热点论文 1 篇；Google Scholar 引用逾 <strong>2000 次</strong>。</p>
+<p>担任多种国际 SCI 期刊客座编委、40 余种 SCI 期刊审稿人及会议程序委员会委员。</p></div>
           <aside class="profile-card" data-reveal aria-label="个人档案">
             <h3>学术档案</h3>
             <dl class="profile-list">
-              <div><dt>Position / 职称</dt><dd>副教授 · 硕士生导师 · 博士团导师</dd></div>
-              <div><dt>Discipline / 学科专业</dt><dd>信息与通信工程</dd></div>
-              <div><dt>Education / 教育背景</dt><dd>2018 年获天津大学工学博士学位<br>天津大学优秀博士论文</dd></div>
-              <div><dt>Talent Program / 人才计划</dt><dd>北洋学者 · 青年骨干教师计划<br>教育部学位与研究生教育评估监测专家库专家</dd></div>
+              <div><dt>Position / 职称</dt><dd>博士 · 副教授 · 硕士生导师 · 博士团导师</dd></div>
+              <div><dt>Discipline / 学科专业</dt><dd>信息与通信工程<br>电子信息</dd></div>
+              <div><dt>Education / 教育背景</dt><dd>2013–2018 天津大学 · 信息与通信工程 · 博士研究生<br>2014–2015 新加坡国立大学 · 计算机学院 · 博士联培</dd></div>
+              <div><dt>Additional Roles / 兼任</dt><dd>泉州经贸职业技术学院客座教授<br>广西民族大学客座教授</dd></div>
+              <div><dt>Talent Program / 人才计划</dt><dd>北洋学者 · 青年骨干教师计划<br>“桐江学者”特聘教授</dd></div>
               <div><dt>Academic Profile</dt><dd><a href="https://scholar.google.com/citations?user=Kr-OYyQAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></dd></div>
             </dl>
             <div class="recruit-note">课题组招收 2026 年硕士研究生与本科生，欢迎通过邮件联系。</div>
@@ -618,7 +632,7 @@
             <div class="lab-venues"><span>IEEE TMM</span><span>IEEE TKDE</span><span>ACM MM</span><span>ICCV</span><span>AAAI</span><span>IP&amp;M</span></div>
           </div>
           <div data-reveal>
-            <ul class="news-list" id="newsList"><li class="news-item"><time class="news-date">2026.04.21</time><p> 热烈祝贺赵宁远同学！其“低照度图像增强”被IEEE Transactions on Multimedia（SCI一区，Top期刊，CCF A类，IF=10.1）录用！该研究为智能安防、自动驾驶、工业视觉等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.04.21</time><p> 热烈祝贺田浩宇同学！其“基于低秩扩散的低照度图像增强”被Signal Processing（SCI二区，IF=3.6）录用！该研究为智能安防、自动驾驶、工业视觉等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.04.17</time><p> 热烈祝贺章文林同学！其“基于立体眼动与刺激融合分析的阿尔茨海默病筛查诊断”被IEEE Journal of Biomedical and Health Informatics（SCI二区，Top期刊，IF=6.8）录用！该研究为老年痴呆及自闭症筛查提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.03.01</time><p> 热烈祝贺章文林同学！其“基于立体眼动的阿尔茨海默病筛查诊断”被Information Processing &amp; Management（SCI一区，Top期刊，IF=6.9）录用！该研究为老年痴呆及自闭症筛查提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.02.16</time><p> 热烈祝贺刘允老师！其“立体图像质量评价”被IEEE Transactions on Multimedia（SCI一区，Top期刊，CCF A类，IF=10.1）录用！该研究为人机交互、虚拟现实及沉浸式体验等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.01.08</time><p> 热烈祝贺陈睿、赵宁远同学！其“基于深度哈希学习的多标签检索”被IEEE Transactions on Multimedia（SCI一区，Top期刊，CCF A类，IF=10.1）录用！该研究为大规模数据检索、隐形关联关系推断等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.12.12</time><p> 热烈祝贺苗壮同学！其“基于多模态脑电分析的记忆状态识别”被IEEE Internet of Things Journal（SCI二区，Top期刊，IF=8.2）录用！该研究为认知筛查、康复及强化等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.11.23</time><p> 热烈祝贺潘婷同学！其“个性化双人肖像可控生成”被Information Fusion（SCI一区，Top期刊，IF=15.5）录用！该研究为婚纱摄影、亲子互动及数字式回忆康复等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.09.28</time><p> 热烈祝贺赵宁远同学！其“红外与可见光图像融合”论文被Knowledge-Based Systems（SCI一区，Top期刊，IF=7.6）录用！该研究为复杂场景视觉监控、多模态智能感知提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.09.05</time><p> 热烈祝贺与刘允老师！其“图像美学评估”被Pattern Recognition（SCI一区，Top期刊，IF=7.6）录用！该研究为视觉质量评价、智能图像创作优化、数字媒体内容审美筛选等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.06.26</time><p> 热烈祝贺谭钧夫同学！其“开放集细粒度识别”论文被IEEE International Conference on Computer Vision（CCF A类国际会议）录用！该研究为开放世界智能感知、未知类别鲁棒检测等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.03.12</time><p> 热烈祝贺乔宇同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为社交多媒体内容理解、短视频智能检索与推荐等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.03.05</time><p> 热烈祝贺杨帆同学！其“无监督异常检测”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为工业视觉质检、复杂场景异常感知等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.02.14</time><p> 热烈祝贺苏恩祈同学！其“异常缺陷检测”论文被Expert Systems with Applications（SCI一区，Top期刊，IF=7.5）录用！该研究为工业视觉质检、复杂场景异常感知等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.02.10</time><p> 热烈祝贺马鹏同学！其“遥感图像变化检测”论文被IEEE Transactions on Geoscience and Remote Sensing（SCI一区，Top期刊，IF=8.6）录用！该研究为智慧城市变化识别、灾害应急评估等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.10.09</time><p> 热烈祝贺刘先燚、张丽娟同学！其“短视频事件检测”论文被Knowledge-Based Systems（SCI一区，Top期刊，IF=7.6）录用！该研究为社交网络舆情分析、公共安全事件监测等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.08.09</time><p> 热烈祝贺范富贵、洪道政同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为短视频内容理解、社交平台标签标注等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.06.26</time><p> 热烈祝贺赵璇同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为短视频智能理解、内容精准推荐等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.05.28</time><p> 热烈祝贺范富贵同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为智能标签标注、多媒体信息检索与推荐等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.10.26</time><p> 热烈祝贺刘先燚、王骥同学！其“图像情感分布学习”论文被ACM International Conference on Multimedia（CCF A类国际会议）录用！该研究为艺术图像情感建模、智能图像情感分析等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.10.16</time><p> 热烈祝贺张凯同学！其“时尚服饰推荐”论文被IEEE Internet of Things Journal（SCI一区，Top期刊，IF=8.2）录用！该研究为社交物联网时尚穿搭推荐、个性化电商导购、智能穿搭辅助决策等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.07.01</time><p> 热烈祝贺刘姝伊同学！其“短视频多模态分类”论文被Information Sciences（SCI一区，Top期刊，IF=8.1）录用！该研究为短视频内容理解、社交多媒体分类、多模态信息智能识别等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.02.20</time><p> 热烈祝贺崔凯同学！其“时尚穿搭兼容性建模”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=8.4）录用！该研究为智能穿搭推荐、电商服饰搭配、时尚内容个性化检索等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2022.01.06</time><p> 热烈祝贺赵玮同学！其“视觉情感分布学习”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=8.4）录用！该研究为图像情感智能分析、多媒体情感感知、视觉内容情感建模等提供技术支撑。</p></li></ul>
+            <ul class="news-list" id="newsList"><li class="news-item"><time class="news-date">2026.12.03</time><p>恭喜刘锐萍和王彧卿两位同学分别获得 2026 年度研究生国家奖学金！</p></li><li class="news-item"><time class="news-date">2026.11.30</time><p>恭喜陈睿同学的短视频哈希检索论文被 IEEE TMM 录用！IEEE TMM 为多媒体领域的顶级期刊，SCI 一区，中科院分区 TOP 级期刊，CCF A 类期刊。</p></li><li class="news-item"><time class="news-date">2026.11.29</time><p>恭喜潘婷同学面向老年认知障碍患者照护、陪伴与康养的个性化故事生成系统论文被 ACM TOMM 录用！ACM TOMM 为多媒体领域的著名期刊。</p></li><li class="news-item"><time class="news-date">2026.08.03</time><p>恭喜刘、黄两位同学获得第十三届大学生新一代信息通信科技大赛全国总决赛工程实践赛道一等奖！</p></li><li class="news-item"><time class="news-date">2026.06.30</time><p>恭喜王彧卿同学的康食营养论文被 ESWA 录用！ESWA 为专家系统领域的顶级期刊，SCI 一区，中科院分区 TOP 级期刊。</p></li><li class="news-item"><time class="news-date">2026.04.25</time><p>恭喜赵宁远同学的低照度图像增强工作被 IEEE TMM 录用！IEEE TMM 为多媒体领域的顶级期刊，SCI 一区，中科院分区 TOP 级期刊，CCF A 类期刊。</p></li><li class="news-item"><time class="news-date">2026.04.21</time><p> 热烈祝贺田浩宇同学！其“基于低秩扩散的低照度图像增强”被Signal Processing（SCI二区，IF=3.6）录用！该研究为智能安防、自动驾驶、工业视觉等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.04.17</time><p> 热烈祝贺章文林同学！其“基于立体眼动与刺激融合分析的阿尔茨海默病筛查诊断”被IEEE Journal of Biomedical and Health Informatics（SCI二区，Top期刊，IF=6.8）录用！该研究为老年痴呆及自闭症筛查提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.03.01</time><p> 热烈祝贺章文林同学！其“基于立体眼动的阿尔茨海默病筛查诊断”被Information Processing &amp; Management（SCI一区，Top期刊，IF=6.9）录用！该研究为老年痴呆及自闭症筛查提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.02.16</time><p> 热烈祝贺刘允老师！其“立体图像质量评价”被IEEE Transactions on Multimedia（SCI一区，Top期刊，CCF A类，IF=10.1）录用！该研究为人机交互、虚拟现实及沉浸式体验等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2026.01.08</time><p> 热烈祝贺陈睿、赵宁远同学！其“基于深度哈希学习的多标签检索”被IEEE Transactions on Multimedia（SCI一区，Top期刊，CCF A类，IF=10.1）录用！该研究为大规模数据检索、隐形关联关系推断等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.12.12</time><p> 热烈祝贺苗壮同学！其“基于多模态脑电分析的记忆状态识别”被IEEE Internet of Things Journal（SCI二区，Top期刊，IF=8.2）录用！该研究为认知筛查、康复及强化等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.11.23</time><p> 热烈祝贺潘婷同学！其“个性化双人肖像可控生成”被Information Fusion（SCI一区，Top期刊，IF=15.5）录用！该研究为婚纱摄影、亲子互动及数字式回忆康复等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.09.28</time><p> 热烈祝贺赵宁远同学！其“红外与可见光图像融合”论文被Knowledge-Based Systems（SCI一区，Top期刊，IF=7.6）录用！该研究为复杂场景视觉监控、多模态智能感知提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.09.05</time><p> 热烈祝贺与刘允老师！其“图像美学评估”被Pattern Recognition（SCI一区，Top期刊，IF=7.6）录用！该研究为视觉质量评价、智能图像创作优化、数字媒体内容审美筛选等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.06.26</time><p> 热烈祝贺谭钧夫同学！其“开放集细粒度识别”论文被IEEE International Conference on Computer Vision（CCF A类国际会议）录用！该研究为开放世界智能感知、未知类别鲁棒检测等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.03.12</time><p> 热烈祝贺乔宇同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为社交多媒体内容理解、短视频智能检索与推荐等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.03.05</time><p> 热烈祝贺杨帆同学！其“无监督异常检测”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为工业视觉质检、复杂场景异常感知等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.02.14</time><p> 热烈祝贺苏恩祈同学！其“异常缺陷检测”论文被Expert Systems with Applications（SCI一区，Top期刊，IF=7.5）录用！该研究为工业视觉质检、复杂场景异常感知等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2025.02.10</time><p> 热烈祝贺马鹏同学！其“遥感图像变化检测”论文被IEEE Transactions on Geoscience and Remote Sensing（SCI一区，Top期刊，IF=8.6）录用！该研究为智慧城市变化识别、灾害应急评估等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.10.09</time><p> 热烈祝贺刘先燚、张丽娟同学！其“短视频事件检测”论文被Knowledge-Based Systems（SCI一区，Top期刊，IF=7.6）录用！该研究为社交网络舆情分析、公共安全事件监测等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.08.09</time><p> 热烈祝贺范富贵、洪道政同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为短视频内容理解、社交平台标签标注等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.06.26</time><p> 热烈祝贺赵璇同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为短视频智能理解、内容精准推荐等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2024.05.28</time><p> 热烈祝贺范富贵同学！其“短视频多标签分类”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=9.7）录用！该研究为智能标签标注、多媒体信息检索与推荐等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.10.26</time><p> 热烈祝贺刘先燚、王骥同学！其“图像情感分布学习”论文被ACM International Conference on Multimedia（CCF A类国际会议）录用！该研究为艺术图像情感建模、智能图像情感分析等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.10.16</time><p> 热烈祝贺张凯同学！其“时尚服饰推荐”论文被IEEE Internet of Things Journal（SCI一区，Top期刊，IF=8.2）录用！该研究为社交物联网时尚穿搭推荐、个性化电商导购、智能穿搭辅助决策等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.07.01</time><p> 热烈祝贺刘姝伊同学！其“短视频多模态分类”论文被Information Sciences（SCI一区，Top期刊，IF=8.1）录用！该研究为短视频内容理解、社交多媒体分类、多模态信息智能识别等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2023.02.20</time><p> 热烈祝贺崔凯同学！其“时尚穿搭兼容性建模”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=8.4）录用！该研究为智能穿搭推荐、电商服饰搭配、时尚内容个性化检索等提供技术支撑。</p></li><li class="news-item"><time class="news-date">2022.01.06</time><p> 热烈祝贺赵玮同学！其“视觉情感分布学习”论文被IEEE Transactions on Multimedia（SCI一区，Top期刊，IF=8.4）录用！该研究为图像情感智能分析、多媒体情感感知、视觉内容情感建模等提供技术支撑。</p></li></ul>
             <button class="button button-secondary news-more" id="newsMore" type="button">查看全部动态</button>
           </div>
         </div>
@@ -839,8 +853,38 @@
         <article class="recruit-card" data-reveal><span class="recruit-label">GRADUATE</span><h3>硕士生招生</h3><p>多媒体组依托天津大学自动化学院、微电子学院、未来技术学院及福州校区，现面向全国招收学术型硕士与专业型硕士。团队每年拥有充裕的学硕、专硕及直博生招生指标，热忱欢迎有志青年加入。欢迎对<b>短视频分析</b>（搜索推荐、情感分析、多标签分类、记忆度预测等）、<b>图像处理</b>（低照度增强、异常检测、图像融合等）、<b>医疗交叉</b>（疼痛评估、营养推荐、疾病筛查、影像处理等）、<b>大模型推理</b>等研究感兴趣，渴望在顶会/顶刊发表成果，有志于解决国家重大需求的同学与我们联系。</p><p>我们期待基础扎实、敢于挑战前沿技术，具有沟通能力的学子加入，共同推进产学研深度融合。有意者请邮箱联系咨询（联系邮箱：<a href="mailto:pgjing@tju.edu.cn">pgjing@tju.edu.cn</a>），期待与你携手探索智能媒体的未来（由于邮件较多，如若无法及时回复，敬请见谅）。</p><a class="button button-secondary" href="mailto:pgjing@tju.edu.cn">联系课题组</a></article>
         <article class="recruit-card wide" data-reveal><span class="recruit-label">DEVELOPMENT</span><h3>成长与发展支持</h3><p><strong>要求概述</strong>：具备良好的沟通能力与团队协作意识，严守学术道德底线，具备一定研究基础，对相关领域有自发的兴趣，拥有计算机视觉、深度学习或相关领域的研究经历者优先。</p><p><strong>实习资源</strong>：鼓励学生在完成计划内研究任务后，开展相关研究方向日常和暑期实习实践，实验室与众多企业（中央电视广播总台，中电信人工智能科技等）保持良好合作关系，可以推荐研究生去相关企业实习。</p><p><strong>就业资源</strong>：实验室毕业生在美团、阿里、华为、快手、抖音等互联网企业，或电信、银行、高校研究所等企事业单位任职，实验室与知名机构合作紧密，为学生提供丰富的就业资源和内推渠道。另有多名毕业生前往北京大学等世界一流大学读博或进行博士后研究。</p><p><strong>毕业要求</strong>：学硕需要有论文要求，专硕毕业可以通过专利认定为毕业条件。实验室不要求硕士毕业生发SCI一区或CCF A，但鼓励同学们发表高水平论文。</p><div class="resource-grid"><div class="resource-logo"><img src="assets/images/78b937cc66c9.webp" alt="新紫光" loading="lazy"></div><div class="resource-logo"><img src="assets/images/a053631bb65a.webp" alt="中兴" loading="lazy"></div><div class="resource-logo"><img src="assets/images/4a5c88f8455e.webp" alt="中央电视台" loading="lazy"></div><div class="resource-logo"><img src="assets/images/f747736987db.webp" alt="香港都会大学" loading="lazy"></div><div class="resource-logo"><img src="assets/images/bce672ac4ee0.webp" alt="中电信" loading="lazy"></div><div class="resource-logo"><img src="assets/images/18eca9de0946.webp" alt="中移动" loading="lazy"></div><div class="resource-logo"><img src="assets/images/1e0efd83a10b.webp" alt="中国农业银行" loading="lazy"></div><div class="resource-logo"><img src="assets/images/4953432451f6.webp" alt="京东" loading="lazy"></div><div class="resource-logo"><img src="assets/images/45c83538d41e.webp" alt="华为" loading="lazy"></div><div class="resource-logo"><img src="assets/images/21d7e02b9b7d.webp" alt="国家开发银行" loading="lazy"></div><div class="resource-logo"><img src="assets/images/17aa11dbe689.webp" alt="字节跳动" loading="lazy"></div><div class="resource-logo"><img src="assets/images/7c81d4846bd4.webp" alt="快手" loading="lazy"></div><div class="resource-logo"><img src="assets/images/e9d5a921549c.webp" alt="理想" loading="lazy"></div><div class="resource-logo"><img src="assets/images/c1ceebf23ad4.webp" alt="美团" loading="lazy"></div><div class="resource-logo"><img src="assets/images/c005606e3f59.webp" alt="阿里" loading="lazy"></div></div></article>
       </div>
+        <div class="destination-showcase" data-reveal>
+          <div class="destination-heading"><h3>毕业去向单位</h3><p>学生毕业后进入央企国企、头部科技企业，或赴国内外高校继续深造。</p></div>
+          <div class="destination-category"><h4>央企国企</h4><div class="destination-logo-grid">
+            <div class="destination-logo"><img src="assets/logos/cgn.webp" alt="中国广核集团有限公司标识" loading="lazy" decoding="async"><span>中国广核</span></div>
+            <div class="destination-logo"><img src="assets/logos/casic.webp" alt="中国航天科工集团有限公司标识" loading="lazy" decoding="async"><span>航天科工</span></div>
+            <div class="destination-logo"><img src="assets/logos/calt.webp" alt="中国运载火箭技术研究院标识" loading="lazy" decoding="async"><span>运载火箭研究院</span></div>
+            <div class="destination-logo"><img src="assets/logos/abc.webp" alt="中国农业银行标识" loading="lazy" decoding="async"><span>中国农业银行</span></div>
+            <div class="destination-logo"><img src="assets/logos/cdb.webp" alt="国家开发银行标识" loading="lazy" decoding="async"><span>国家开发银行</span></div>
+            <div class="destination-logo"><img src="assets/logos/crdc.webp" alt="中国铁路设计集团有限公司标识" loading="lazy" decoding="async"><span>中国铁路设计集团</span></div>
+            <div class="destination-logo"><img src="assets/logos/crrc.webp" alt="中国中车集团有限公司标识" loading="lazy" decoding="async"><span>中国中车</span></div>
+          </div></div>
+          <div class="destination-category"><h4>头部科技</h4><div class="destination-logo-grid">
+            <div class="destination-logo"><img src="assets/logos/alibaba.webp" alt="阿里巴巴集团控股有限公司标识" loading="lazy" decoding="async"><span>阿里巴巴</span></div>
+            <div class="destination-logo"><img src="assets/logos/meituan.webp" alt="北京三快在线科技有限公司（美团）标识" loading="lazy" decoding="async"><span>美团</span></div>
+            <div class="destination-logo"><img src="assets/logos/kuaishou.webp" alt="北京快手科技有限公司标识" loading="lazy" decoding="async"><span>快手</span></div>
+            <div class="destination-logo"><img src="assets/logos/jd.webp" alt="京东集团股份有限公司标识" loading="lazy" decoding="async"><span>京东</span></div>
+            <div class="destination-logo"><img src="assets/logos/douyin.webp" alt="北京抖音信息服务有限公司标识" loading="lazy" decoding="async"><span>抖音</span></div>
+            <div class="destination-logo"><img src="assets/logos/baidu.webp" alt="百度集团股份有限公司标识" loading="lazy" decoding="async"><span>百度</span></div>
+            <div class="destination-logo"><img src="assets/logos/huawei.webp" alt="华为技术有限公司标识" loading="lazy" decoding="async"><span>华为</span></div>
+          </div></div>
+          <div class="destination-category"><h4>升学深造</h4><div class="destination-logo-grid">
+            <div class="destination-logo"><img src="assets/logos/pku.webp" alt="北京大学标识" loading="lazy" decoding="async"><span>北京大学</span></div>
+            <div class="destination-logo"><img src="assets/logos/nankai.webp" alt="南开大学标识" loading="lazy" decoding="async"><span>南开大学</span></div>
+            <div class="destination-logo"><img src="assets/logos/hust.webp" alt="华中科技大学标识" loading="lazy" decoding="async"><span>华中科技大学</span></div>
+            <div class="destination-logo"><img src="assets/logos/tju.webp" alt="天津大学标识" loading="lazy" decoding="async"><span>天津大学</span></div>
+            <div class="destination-logo"><img src="assets/logos/hkust.webp" alt="香港科技大学标识" loading="lazy" decoding="async"><span>香港科技大学</span></div>
+            <div class="destination-logo"><img src="assets/logos/ucd.webp" alt="都柏林大学标识" loading="lazy" decoding="async"><span>都柏林大学</span></div>
+            <div class="destination-logo"><img src="assets/logos/rub.webp" alt="德国波鸿大学标识" loading="lazy" decoding="async"><span>德国波鸿大学</span></div>
+          </div></div>
+        </div>
         <div class="outcomes" data-reveal>
-          <h3>毕业去向</h3>
+          <h3>毕业生去向明细</h3>
           <div class="outcome-grid"><article class="outcome-card"><h4>知名高校深造</h4><ul class="outcome-list"><li><strong>Mr. Yuan</strong><span>澳门大学</span></li><li><strong>Mr. Qiao</strong><span>都柏林大学</span></li><li><strong>Mr. Sun</strong><span>北京大学</span></li><li><strong>Mr. Cui</strong><span>华中科技大学</span></li><li><strong>Mr. Jin</strong><span>南开大学</span></li><li><strong>Ms. Tian</strong><span>德国波鸿大学</span></li><li><strong>Mr. Li</strong><span>香港科技大学</span></li></ul></article><article class="outcome-card"><h4>知名企业</h4><ul class="outcome-list"><li><strong>Mr. Liu</strong><span>北京快手科技有限公司</span></li><li><strong>Mr. Zhang</strong><span>北京三快在线科技有限公司（美团）</span></li><li><strong>Ms. Liu</strong><span>阿里巴巴集团控股有限公司</span></li><li><strong>Mr. Wang</strong><span>阿里巴巴集团控股有限公司</span></li><li><strong>Mr. Ma</strong><span>中国电信股份有限公司北京分公司</span></li><li><strong>Mr. Sui</strong><span>北京理想汽车有限公司</span></li><li><strong>Mr. Bai</strong><span>北京抖音信息服务有限公司</span></li><li><strong>Mr. Li</strong><span>北京京东尚科信息技术有限公司</span></li><li><strong>Mr. Li</strong><span>华为技术有限公司</span></li><li><strong>Ms. Zhai</strong><span>中国电信股份有限公司上海分公司</span></li><li><strong>Mr. Cui</strong><span>国家开发银行</span></li><li><strong>Ms. zhang</strong><span>中国农业银行</span></li><li><strong>Mr. Fan</strong><span>华为博士后科研工作站（杭州）</span></li><li><strong>Mr. zhao</strong><span>国家超级计算天津中心</span></li><li><strong>Mr. Wang</strong><span>中国铁路设计集团有限公司</span></li><li><strong>Ms. Tian</strong><span>河南省广播电视台</span></li><li><strong>Mr. Lin</strong><span>厦门天马微电子有限公司</span></li><li><strong>Ms. Zheng</strong><span>北京理想汽车有限公司</span></li><li><strong>Mr. Chen</strong><span>中国中车集团有限公司</span></li></ul></article><article class="outcome-card"><h4>政府部门</h4><ul class="outcome-list"><li><strong>Ms. Jing</strong><span>山西选调生</span></li><li><strong>Mr. Liu</strong><span>杭州公务员</span></li><li><strong>Mr. Wu</strong><span>中华人民共和国自然资源部</span></li><li><strong>Mr. Li</strong><span>北京市科学技术委员会</span></li><li><strong>Ms. Zhang</strong><span>绍兴公务员</span></li><li><strong>Mr. Su</strong><span>沈阳公务员</span></li><li><strong>Mr. Liu</strong><span>冀北电网</span></li></ul></article><article class="outcome-card"><h4>科研院所</h4><ul class="outcome-list"><li><strong>Ms. Song</strong><span>航天科工一院</span></li><li><strong>Mr. Yuan</strong><span>中国科学院深圳先进技术研究院</span></li><li><strong>Mr. Ye</strong><span>之江实验室</span></li><li><strong>Mr. Chen</strong><span>中国航天科工集团第九研究院</span></li></ul></article></div>
         </div>
       </div>
@@ -877,8 +921,8 @@
         <div data-reveal>
           <div class="contact-list">
             <div class="contact-item"><span>E-mail / 电子邮箱</span><a href="mailto:pgjing@tju.edu.cn">pgjing@tju.edu.cn</a></div>
-            <div class="contact-item"><span>Office / 办公地址</span><p>天津大学电气自动化与信息工程学院 26 教学楼 D 区 330</p></div>
-            <div class="contact-item"><span>Address / 通讯地址</span><p>中国天津市南开区卫津路 92 号，300072</p></div>
+            <div class="contact-item"><span>Office / 办公地址</span><p>天津大学电气自动化与信息工程学院26教学楼D区330</p></div>
+            <div class="contact-item"><span>Address / 通讯地址</span><p>中国天津市南开区卫津路92号，300072</p></div>
           </div>
           <div class="contact-actions">
             <a class="button button-primary" href="mailto:pgjing@tju.edu.cn">发送邮件</a>
