@@ -279,10 +279,10 @@
     .publications-more { display: flex; margin: 30px auto 0; }
     .scholar-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; color: var(--blue); font-size: 14px; font-weight: 650; }
 
-    .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; counter-reset: project; }
-    .project-card { position: relative; min-height: 160px; padding: 26px 26px 26px 74px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); counter-increment: project; }
-    .project-card::before { content: counter(project, decimal-leading-zero); position: absolute; top: 26px; left: 24px; color: var(--gold); font-family: var(--font-serif); font-size: 19px; }
-    .project-card p { margin: 0; color: var(--text-soft); font-size: 16px; line-height: 1.85; }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; counter-reset: project; }
+    .project-card { position: relative; min-height: 104px; padding: 18px 20px 18px 62px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); counter-increment: project; }
+    .project-card::before { content: counter(project, decimal-leading-zero); position: absolute; top: 18px; left: 20px; color: var(--gold); font-family: var(--font-serif); font-size: 17px; }
+    .project-card p { margin: 0; color: var(--text-soft); font-size: 16px; line-height: 1.7; }
 
     .member-group { margin-bottom: 40px; }
     .member-group:last-child { margin-bottom: 0; }
@@ -457,8 +457,8 @@
       .publication-year { font-size: 14px; }
       .publication-citation { font-size: 15px; line-height: 1.6; }
       .projects-grid { gap: 12px; }
-      .project-card { min-height: 0; padding: 22px 20px 22px 62px; }
-      .project-card::before { top: 21px; left: 19px; font-size: 16px; }
+      .project-card { min-height: 0; padding: 16px 16px 16px 52px; }
+      .project-card::before { top: 16px; left: 16px; font-size: 15px; }
       .member-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
       .member-info { padding: 10px; }
       .member-info strong { font-size: 13px; }
