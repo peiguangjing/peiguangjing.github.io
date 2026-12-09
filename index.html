@@ -585,9 +585,9 @@
       .destination-heading p { margin-top: 10px; }
       .destination-logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
       .destination-logo { min-height: 100px; padding: 12px 6px; }
-      .research-tabs { flex-wrap: nowrap; margin-right: -16px; padding-right: 16px; overflow-x: auto; scrollbar-width: none; }
-      .research-tabs::-webkit-scrollbar { display: none; }
-      .research-tab { flex: 0 0 auto; }
+      .research-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-right: 0; padding-right: 0; margin-bottom: 22px; overflow: visible; }
+      .research-tab { display: flex; align-items: center; width: 100%; min-height: 46px; padding: 9px 12px; border-radius: 12px; font-size: 13px; line-height: 1.45; text-align: left; white-space: normal; }
+      .research-tabs .research-tab:last-child { grid-column: 1 / -1; }
       .research-topic summary { min-height: 74px; padding: 18px; }
       .topic-title { font-size: 16px; }
       .topic-content { gap: 22px; padding: 0 18px 20px; }
@@ -1808,7 +1808,7 @@
 <div class="news-layout">
 <div class="lab-intro" data-reveal="">
 <h3>TJU Multimedia Group</h3>
-<p>天津大学多媒体组依托天津大学电气自动化与信息工程学院，隶属于天津大学教育部电视与图像信息研究所。天津大学多媒体组由苏育挺老师和井佩光老师领衔，实验室共有博硕士研究生20余名。团队围绕短视频多维内容分析与理解，多源图像增强与鲁棒异常检测，医疗影像处理与精准诊疗等研究方向发表论文100余篇（其中CCF-A及IEEE/ACM Trans级别50余篇）。团队在保持基础理论创新的同时，积极推动产学研深度融合，与中央广播电视总台，中兴通讯，中国移动通信集团设计院、中电信人工智能科技等知名机构长期合作，完成技术攻关项目。</p>
+<p>天津大学多媒体组由天津大学教育部电视与图像信息研究所与电气自动化与信息工程学院共同建设，由苏育挺老师和井佩光老师领衔，实验室共有博硕士研究生20余名。团队围绕短视频多维内容分析与理解，多源图像增强与鲁棒异常检测，医疗影像处理与精准诊疗等研究方向发表论文100余篇（其中CCF-A及IEEE/ACM Trans级别50余篇）。团队在保持基础理论创新的同时，积极推动产学研深度融合，与中央广播电视总台，中兴通讯，中国移动通信集团设计院、中电信人工智能科技等知名机构长期合作，完成技术攻关项目。</p>
 <div class="lab-venues"><span>IEEE TMM</span><span>IEEE TKDE</span><span>IEEE TIP</span><span>IEEE TCSVT</span><span>ACM MM</span><span>ICCV</span><span>ICRA</span><span>AAAI</span><span>ESWA</span></div>
 </div>
 <div data-reveal="">
