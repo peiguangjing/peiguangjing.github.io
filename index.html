@@ -101,7 +101,7 @@
     .brand-copy strong { font-family: var(--font-serif); font-size: 17px; letter-spacing: .01em; }
     .brand-copy span { margin-top: 5px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .14em; }
     .nav-links { display: flex; align-items: center; gap: 26px; margin: 0; padding: 0; list-style: none; }
-    .nav-links a { position: relative; color: var(--text-soft); font-size: 13px; font-weight: 600; white-space: nowrap; transition: color .2s ease; }
+    .nav-links a { position: relative; color: var(--text-soft); font-size: 15px; font-weight: 600; white-space: nowrap; transition: color .2s ease; }
     .nav-links a::after { content: ""; position: absolute; right: 0; bottom: -9px; left: 0; height: 2px; background: var(--gold); transform: scaleX(0); transition: transform .2s ease; }
     .nav-links a:hover, .nav-links a.active { color: var(--text); }
     .nav-links a.active::after { transform: scaleX(1); }
@@ -502,9 +502,18 @@
     .recruit-card a:not(.button) { color: var(--blue); }
     .resource-title { margin: 30px 0 8px; color: var(--text); font-size: 20px; }
     .resource-intro { margin: 0; font-size: 15px !important; }
+    .destination-year { margin-top: 16px; padding: 18px 20px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-soft); }
+    .destination-year-label { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 14px; color: var(--gold); font-size: 12px; font-weight: 750; letter-spacing: .12em; }
+    .destination-year-label::after { content: ""; width: 26px; height: 1px; background: currentColor; opacity: .5; }
+    .destination-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 20px; margin: 0; padding: 0; list-style: none; }
+    .destination-list li { display: flex; align-items: baseline; gap: 7px; font-size: 15px; line-height: 1.5; }
+    .destination-list .dest-name { flex: none; color: var(--muted); font-size: 14px; }
+    .destination-list .dest-arrow { flex: none; color: var(--gold); font-size: 12px; }
+    .destination-list .dest-unit { color: var(--text); font-weight: 600; }
     .resource-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 24px; }
-    .resource-logo { display: grid; min-height: 98px; place-items: center; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
-    .resource-logo img { width: auto; max-width: 100%; height: 64px; object-fit: contain; }
+    .resource-logo { display: grid; min-height: 108px; place-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+    .resource-logo img { width: auto; max-width: 100%; height: 74px; object-fit: contain; }
+    .resource-logo.logo-tall img { height: 90px; }
     .destination-showcase { margin-top: 52px; }
     .destination-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
     .destination-heading h3 { font-size: 23px; }
@@ -568,11 +577,12 @@
     [data-reveal].revealed { opacity: 1; transform: none; }
 
     @media (max-width: 1080px) {
-      .nav-links { gap: 17px; }
-      .nav-links a { font-size: 12px; }
+      .nav-links { gap: 18px; }
+      .nav-links a { font-size: 14px; }
       .hero-main { gap: 50px; }
       .member-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
       .resource-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .destination-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 860px) {
       .container { width: min(100% - 36px, 720px); }
@@ -728,8 +738,8 @@
       .member-info strong { font-size: 13px; }
       .member-info a { font-size: 9px; }
       .resource-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .resource-logo { min-height: 86px; padding: 10px; }
-      .resource-logo img { height: 56px; }
+      .resource-logo { min-height: 96px; padding: 10px; }
+      .resource-logo img { height: 64px; }
       .outcome-list li { grid-template-columns: 74px 1fr; }
       .gallery-grid { gap: 8px; }
       .gallery-item { min-height: 150px; }
@@ -1875,7 +1885,7 @@
 <div class="recruit-grid">
 <article class="recruit-card" data-reveal=""><span class="recruit-label">UNDERGRADUATE</span><h3>本科实习</h3><p>天津大学多媒体组欢迎天津大学自动化学院，微电子学院，未来技术学院与福州校区的大一、大二、大三同学来实验室实习，请同学邮件联系!（联系邮箱：<a href="mailto:pgjing@tju.edu.cn">pgjing@tju.edu.cn</a>）</p><p><strong>毕业设计</strong>：欢迎天津大学自动化学院、微电子学院、未来技术学院及福州校区的大四同学来课题组完成毕业设计，围绕短视频分析、图像处理、医疗交叉等方向开展研究，优秀成果可进一步攻读研究生。请提前邮件联系。</p><a class="button button-secondary" href="mailto:pgjing@tju.edu.cn">邮件咨询</a></article>
 <article class="recruit-card" data-reveal=""><span class="recruit-label">GRADUATE</span><h3>硕士生招生</h3><p>多媒体组依托天津大学自动化学院、微电子学院、未来技术学院及福州校区，面向全国招收学术型硕士与专业型硕士，学硕、专硕及直博招生指标充裕。欢迎对<b>短视频分析</b>（搜索推荐、情感分析、多标签分类、记忆度预测）、<b>图像处理</b>（低照度增强、异常检测、图像融合）、<b>医疗交叉</b>（疼痛评估、营养推荐、疾病筛查、影像处理等）、<b>大模型推理</b>等方向感兴趣，立志发表高水平成果的同学加入。</p><p>有意者请邮件联系咨询（联系邮箱：pgjing@tju.edu.cn），期待与你携手探索智能媒体的未来（邮件较多，如未能及时回复，敬请见谅）。</p><a class="button button-secondary" href="mailto:pgjing@tju.edu.cn">联系课题组</a></article>
-<article class="recruit-card wide" data-reveal=""><span class="recruit-label">DEVELOPMENT</span><h3>成长与发展支持</h3><p><strong>要求概述</strong>：具备良好的沟通能力与团队协作意识，严守学术道德底线，具备一定研究基础，对相关领域有自发的兴趣，拥有计算机视觉、深度学习或相关领域的研究经历者优先。</p><p><strong>实习资源</strong>：鼓励学生在完成计划内研究任务后，开展相关研究方向日常和暑期实习实践，实验室与众多企业（中央电视广播总台，中电信人工智能科技等）保持良好合作关系，可以推荐研究生去相关企业实习。</p><p><strong>就业资源</strong>：实验室毕业生在美团、阿里、华为、快手、抖音等互联网企业，或电信、银行、高校研究所等企事业单位任职，实验室与知名机构合作紧密，为学生提供丰富的就业资源和内推渠道。另有多名毕业生前往北京大学等世界一流大学读博或进行博士后研究。</p><p><strong>毕业要求</strong>：学硕需要有论文要求，专硕毕业可以通过专利认定为毕业条件。实验室不要求硕士毕业生发SCI一区或CCF A，但鼓励同学们发表高水平论文。</p><h4 class="resource-title">毕业去向</h4><p class="resource-intro">合作单位与学生毕业去向涵盖央企国企、头部科技企业及国内外升学高校，如新紫光集团有限公司、中兴通讯股份有限公司、中央广播电视总台、中国电信集团有限公司、中国移动通信集团有限公司、中国农业银行股份有限公司、北京京东世纪贸易有限公司、华为技术有限公司、国家开发银行、北京字节跳动科技有限公司、北京快手科技有限公司、理想汽车、美团、阿里巴巴集团控股有限公司、中国广核集团有限公司、中国航天科工集团有限公司、中国航天科技集团有限公司、中国铁建股份有限公司、中国中车集团有限公司、百度在线网络技术（北京）有限公司、南开大学、华中科技大学、香港理工大学等</p><div class="resource-grid"><div class="resource-logo"><img alt="新紫光" loading="lazy" src="assets/images/78b937cc66c9.webp"></div><div class="resource-logo"><img alt="中央网信办（国家网信办）" loading="lazy" src="assets/images/a053631bb65a.webp"></div><div class="resource-logo"><img alt="中央电视台" loading="lazy" src="assets/images/4a5c88f8455e.webp"></div><div class="resource-logo"><img alt="中电信" loading="lazy" src="assets/images/bce672ac4ee0.webp"></div><div class="resource-logo"><img alt="中移动" loading="lazy" src="assets/images/18eca9de0946.webp"></div><div class="resource-logo"><img alt="中国农业银行" loading="lazy" src="assets/images/1e0efd83a10b.webp"></div><div class="resource-logo"><img alt="京东" loading="lazy" src="assets/images/4953432451f6.webp"></div><div class="resource-logo"><img alt="华为" loading="lazy" src="assets/images/45c83538d41e.webp"></div><div class="resource-logo"><img alt="国家开发银行" loading="lazy" src="assets/images/21d7e02b9b7d.webp"></div><div class="resource-logo"><img alt="字节跳动" loading="lazy" src="assets/images/17aa11dbe689.webp"></div><div class="resource-logo"><img alt="快手" loading="lazy" src="assets/images/7c81d4846bd4.webp"></div><div class="resource-logo"><img alt="理想" loading="lazy" src="assets/images/e9d5a921549c.webp"></div><div class="resource-logo"><img alt="美团" loading="lazy" src="assets/images/c1ceebf23ad4.webp"></div><div class="resource-logo"><img alt="阿里" loading="lazy" src="assets/images/c005606e3f59.webp"></div><div class="resource-logo"><img alt="中国广核集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/cgn.webp"></div><div class="resource-logo"><img alt="中国航天科工集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/casic.webp"></div><div class="resource-logo"><img alt="中国航天科技集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/calt.webp"></div><div class="resource-logo"><img alt="中国铁路设计集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/crdc.webp"></div><div class="resource-logo"><img alt="中国中车集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/crrc.webp"></div><div class="resource-logo"><img alt="百度集团股份有限公司标识" decoding="async" loading="lazy" src="assets/logos/baidu.webp"></div></div></article>
+<article class="recruit-card wide" data-reveal=""><span class="recruit-label">DEVELOPMENT</span><h3>成长与发展支持</h3><p><strong>要求概述</strong>：具备良好的沟通能力与团队协作意识，严守学术道德底线，具备一定研究基础，对相关领域有自发的兴趣，拥有计算机视觉、深度学习或相关领域的研究经历者优先。</p><p><strong>实习资源</strong>：鼓励学生在完成计划内研究任务后，开展相关研究方向日常和暑期实习实践，实验室与众多企业（中央电视广播总台，中电信人工智能科技等）保持良好合作关系，可以推荐研究生去相关企业实习。</p><p><strong>就业资源</strong>：实验室毕业生在美团、阿里、华为、快手、抖音等互联网企业，或电信、银行、高校研究所等企事业单位任职，实验室与知名机构合作紧密，为学生提供丰富的就业资源和内推渠道。另有多名毕业生前往北京大学等世界一流大学读博或进行博士后研究。</p><p><strong>毕业要求</strong>：学硕需要有论文要求，专硕毕业可以通过专利认定为毕业条件。实验室不要求硕士毕业生发SCI一区或CCF A，但鼓励同学们发表高水平论文。</p><h4 class="resource-title">毕业去向</h4><p class="resource-intro">合作单位与学生毕业去向涵盖央企国企、头部科技企业及国内外升学高校，如新紫光集团有限公司、中兴通讯股份有限公司、中央广播电视总台、中国电信集团有限公司、中国移动通信集团有限公司、中国农业银行股份有限公司、北京京东世纪贸易有限公司、华为技术有限公司、国家开发银行、北京字节跳动科技有限公司、北京快手科技有限公司、理想汽车、美团、阿里巴巴集团控股有限公司、中国广核集团有限公司、中国航天科工集团有限公司、中国航天科技集团有限公司、中国铁建股份有限公司、中国中车集团有限公司、百度在线网络技术（北京）有限公司、南开大学、华中科技大学、香港理工大学等</p><div class="destination-year"><span class="destination-year-label">2026届</span><ul class="destination-list"><li><span class="dest-name">刘某某</span><span class="dest-arrow">→</span><span class="dest-unit">冀北电网</span></li><li><span class="dest-name">田某某</span><span class="dest-arrow">→</span><span class="dest-unit">中央网信办</span></li><li><span class="dest-name">钟某某</span><span class="dest-arrow">→</span><span class="dest-unit">北京纪检委</span></li><li><span class="dest-name">陈某某</span><span class="dest-arrow">→</span><span class="dest-unit">中国中车</span></li><li><span class="dest-name">郑某某</span><span class="dest-arrow">→</span><span class="dest-unit">理想汽车</span></li><li><span class="dest-name">程某某</span><span class="dest-arrow">→</span><span class="dest-unit">中国航天</span></li><li><span class="dest-name">赵某某</span><span class="dest-arrow">→</span><span class="dest-unit">天津大学</span></li><li><span class="dest-name">谷某某</span><span class="dest-arrow">→</span><span class="dest-unit">天津大学</span></li></ul></div><div class="resource-grid"><div class="resource-logo"><img alt="新紫光" loading="lazy" src="assets/images/78b937cc66c9.webp"></div><div class="resource-logo"><img alt="中央网信办（国家网信办）" loading="lazy" src="assets/images/a053631bb65a.webp"></div><div class="resource-logo"><img alt="中央电视台" loading="lazy" src="assets/images/4a5c88f8455e.webp"></div><div class="resource-logo"><img alt="中电信" loading="lazy" src="assets/images/bce672ac4ee0.webp"></div><div class="resource-logo"><img alt="中移动" loading="lazy" src="assets/images/18eca9de0946.webp"></div><div class="resource-logo"><img alt="中国农业银行" loading="lazy" src="assets/images/1e0efd83a10b.webp"></div><div class="resource-logo"><img alt="京东" loading="lazy" src="assets/images/4953432451f6.webp"></div><div class="resource-logo"><img alt="华为" loading="lazy" src="assets/images/45c83538d41e.webp"></div><div class="resource-logo"><img alt="国家开发银行" loading="lazy" src="assets/images/21d7e02b9b7d.webp"></div><div class="resource-logo"><img alt="字节跳动" loading="lazy" src="assets/images/17aa11dbe689.webp"></div><div class="resource-logo"><img alt="快手" loading="lazy" src="assets/images/7c81d4846bd4.webp"></div><div class="resource-logo"><img alt="理想" loading="lazy" src="assets/images/e9d5a921549c.webp"></div><div class="resource-logo"><img alt="美团" loading="lazy" src="assets/images/c1ceebf23ad4.webp"></div><div class="resource-logo"><img alt="阿里" loading="lazy" src="assets/images/c005606e3f59.webp"></div><div class="resource-logo"><img alt="中国广核集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/cgn.webp"></div><div class="resource-logo logo-tall"><img alt="中国航天科工集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/casic.webp"></div><div class="resource-logo logo-tall"><img alt="中国航天科技集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/calt.webp"></div><div class="resource-logo"><img alt="中国铁路设计集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/crdc.webp"></div><div class="resource-logo"><img alt="中国中车集团有限公司标识" decoding="async" loading="lazy" src="assets/logos/crrc.webp"></div><div class="resource-logo"><img alt="百度集团股份有限公司标识" decoding="async" loading="lazy" src="assets/logos/baidu.webp"></div></div></article>
 </div>
 </div>
 </section>
