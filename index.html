@@ -592,6 +592,8 @@
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 11px; }
     .footer-links { display: flex; gap: 18px; }
     .footer-links a:hover { color: var(--blue); }
+    .footer-visits { display: inline-flex; align-items: center; gap: 6px; margin-left: 10px; white-space: nowrap; }
+    .footer-visits img { display: block; height: 18px; width: auto; border-radius: 3px; vertical-align: middle; }
     .back-to-top { position: fixed; right: 22px; bottom: 22px; z-index: 50; opacity: 0; transform: translateY(12px); pointer-events: none; transition: .2s ease; }
     .back-to-top.visible { opacity: 1; transform: none; pointer-events: auto; }
     .toast { position: fixed; bottom: 28px; left: 50%; z-index: 300; padding: 11px 18px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; color: #fff; background: rgba(7,28,48,.94); box-shadow: var(--shadow-lg); font-size: 13px; opacity: 0; transform: translate(-50%, 12px); pointer-events: none; transition: .2s ease; }
@@ -1897,7 +1899,7 @@
 </main>
 <footer class="site-footer">
 <div class="container footer-inner">
-<span>© 2026 Peiguang Jing · Tianjin University</span>
+<span>© 2026 Peiguang Jing · Tianjin University<span class="footer-visits"><span>访问次数</span><img alt="网站访问次数" loading="eager" referrerpolicy="no-referrer-when-downgrade" src="https://hits.sh/pgj-tju.github.io.svg?label=%E8%AE%BF%E9%97%AE%E6%AC%A1%E6%95%B0&amp;style=flat-square&amp;labelColor=0b2742&amp;color=c9a668"></span></span>
 <div class="footer-links"><a href="https://github.com/peiguangjing" rel="noopener noreferrer" target="_blank">GitHub</a><a href="https://scholar.google.com/citations?user=Kr-OYyQAAAAJ&amp;hl=zh-CN" rel="noopener noreferrer" target="_blank">Google Scholar</a><a href="#home">返回顶部 ↑</a></div>
 </div>
 </footer>
