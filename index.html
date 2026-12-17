@@ -454,10 +454,10 @@
     .lab-venues { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
     .lab-venues span { padding: 4px 9px; border-radius: 5px; color: var(--blue); background: var(--surface-soft); font-size: 12px; font-weight: 650; }
     .news-list { margin: 0; padding: 0; list-style: none; }
-    .news-item { position: relative; padding: 0 0 14px 30px; border-left: 1px solid var(--line); }
+    .news-item { position: relative; padding: 0 0 9px 30px; border-left: 1px solid var(--line); }
     .news-item::before { content: ""; position: absolute; top: 8px; left: -5px; width: 9px; height: 9px; border: 2px solid var(--surface); border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
-    .news-date { display: block; margin-bottom: 6px; color: var(--blue); font-family: var(--font-serif); font-size: 14px; font-weight: 700; }
-    .news-item p { margin: 0; color: var(--text-soft); font-size: 15px; line-height: 1.85; }
+    .news-date { display: block; margin-bottom: 2px; color: var(--blue); font-family: var(--font-serif); font-size: 14px; font-weight: 700; }
+    .news-item p { margin: 0; color: var(--text-soft); font-size: 15px; line-height: 1.6; }
     .news-pin { display: inline-block; margin-right: 6px; color: var(--gold); font-size: 12px; font-weight: 750; letter-spacing: .04em; vertical-align: 1px; }
     .news-pinned p { color: var(--text); }
     .news-link { color: var(--blue); overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: rgba(36,99,155,.35); text-underline-offset: 3px; }
@@ -573,13 +573,13 @@
     .gallery-item:hover img { transform: scale(1.04); }
     .gallery-item span { position: absolute; right: 0; bottom: 0; left: 0; padding: 32px 15px 13px; color: #fff; background: linear-gradient(transparent, rgba(7,28,48,.82)); font-size: 14px; text-align: left; }
     .media-section-title { margin: 56px 0 22px; font-size: 23px; }
-    .media-cards { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
-    .media-card { grid-column: span 2; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+    .media-cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+    .media-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
     .media-card > .media-zoom { width: 100%; border-radius: 0; }
     .media-card > .media-zoom img { height: auto; aspect-ratio: 382 / 251; }
-    .media-card-legacy { grid-column: span 3; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
-    .media-card-legacy > .media-zoom img { height: 100%; min-height: 240px; aspect-ratio: auto; }
-    .media-body { padding: 22px; color: var(--text-soft); font-size: 15px; line-height: 1.85; }
+    .media-card-legacy { display: block; }
+    .media-card-legacy > .media-zoom img { height: auto; min-height: 0; aspect-ratio: 382 / 251; }
+    .media-body { padding: 16px; color: var(--text-soft); font-size: 15px; line-height: 1.8; }
     .media-body .media-tag, .media-body span { display: inline-block; margin: 0 0 10px; color: var(--gold); font-size: 12px; font-weight: 750; letter-spacing: .08em; }
     .media-body strong { color: var(--text); }
 
@@ -612,6 +612,7 @@
     [data-reveal].revealed { opacity: 1; transform: none; }
 
     @media (max-width: 1080px) {
+      .media-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .nav-links { gap: 18px; }
       .nav-links a { font-size: 14px; }
       .hero-main { gap: 50px; }
@@ -2007,8 +2008,8 @@
       const newsMore = $('#newsMore');
       let newsExpanded = false;
       const updateNews = () => {
-        newsItems.forEach((item, index) => { item.hidden = !newsExpanded && index >= 6; });
-        newsMore.hidden = newsItems.length <= 6;
+        newsItems.forEach((item, index) => { item.hidden = !newsExpanded && index >= 8; });
+        newsMore.hidden = newsItems.length <= 8;
         newsMore.textContent = newsExpanded ? '收起部分动态' : `查看全部 ${newsItems.length} 条动态`;
       };
       newsMore.addEventListener('click', () => { newsExpanded = !newsExpanded; updateNews(); });
